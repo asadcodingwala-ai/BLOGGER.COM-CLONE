@@ -1,0 +1,8 @@
+{
+  "name": "GeminiScribe Blog",
+  "description": "A functional blogging platform inspired by Blogger, featuring AI-powered content generation, post editing, and a responsive reading experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
